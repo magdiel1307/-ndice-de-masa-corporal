@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\magdi\\Desktop\\cruz.7\\calculador de imc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1405A655-0B22-48F3-93F3-32C453DAB94C}|calculador de imc\\calculador de imc.csproj|c:\\users\\magdi\\desktop\\cruz.7\\calculador de imc\\calculador de imc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1405A655-0B22-48F3-93F3-32C453DAB94C}|calculador de imc\\calculador de imc.csproj|solutionrelative:calculador de imc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\magdi\\Desktop\\cruz.7\\calculador de imc\\calculador de imc\\Program.cs",
+              "RelativeDocumentMoniker": "calculador de imc\\Program.cs",
+              "ToolTip": "C:\\Users\\magdi\\Desktop\\cruz.7\\calculador de imc\\calculador de imc\\Program.cs",
+              "RelativeToolTip": "calculador de imc\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:13:25.231Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

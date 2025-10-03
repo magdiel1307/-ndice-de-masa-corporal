@@ -1,0 +1,15 @@
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\bin\Debug\net8.0\calculador de imc.exe
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\bin\Debug\net8.0\calculador de imc.deps.json
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\bin\Debug\net8.0\calculador de imc.runtimeconfig.json
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\bin\Debug\net8.0\calculador de imc.dll
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\bin\Debug\net8.0\calculador de imc.pdb
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\obj\Debug\net8.0\calculador de imc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\obj\Debug\net8.0\calculador de imc.AssemblyInfoInputs.cache
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\obj\Debug\net8.0\calculador de imc.AssemblyInfo.cs
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\obj\Debug\net8.0\calculador de imc.csproj.CoreCompileInputs.cache
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\obj\Debug\net8.0\calculador de imc.sourcelink.json
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\obj\Debug\net8.0\calculador de imc.dll
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\obj\Debug\net8.0\refint\calculador de imc.dll
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\obj\Debug\net8.0\calculador de imc.pdb
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\obj\Debug\net8.0\calculador de imc.genruntimeconfig.cache
+C:\Users\magdi\Desktop\cruz.7\calculador de imc\calculador de imc\obj\Debug\net8.0\ref\calculador de imc.dll
